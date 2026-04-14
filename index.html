@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Convivencia y Diversidad · 3º ESO</title>
+
+<style>
+:root{
+  --bg:#f0f6ff;
+  --card:#ffffff;
+  --blue:#2563eb;
+  --green:#16a34a;
+  --red:#dc2626;
+  --yellow:#facc15;
+  --ink:#1e293b;
+}
+
+body{
+  margin:0;
+  font-family:Arial;
+  background:var(--bg);
+  color:var(--ink);
+}
+
+.wrap{
+  width:90%;
+  margin:auto;
+  margin-top:20px;
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:18px;
+  margin-bottom:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+h1{
+  text-align:center;
+  color:var(--blue);
+}
+
+.big{
+  font-size:20px;
+  font-weight:bold;
+}
+
+button{
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  margin:5px;
+  cursor:pointer;
+}
+
+.ok{background:var(--green);color:white;}
+.bad{background:var(--red);color:white;}
+
+.result{
+  font-weight:bold;
+  margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<h1>🌍 Convivencia y Diversidad</h1>
+
+<div class="card">
+<p class="big">🟣 MULTICULTURALIDAD</p>
+<p>Aceptar culturas diferentes</p>
+<p>🍲 comida · 🎶 música · 👕 ropa</p>
+</div>
+
+<div class="card">
+<p class="big">🔵 INTEGRACIÓN</p>
+<p>Respetar normas y convivir</p>
+<p>📚 escuela · ⚖️ leyes · 🤝 respeto</p>
+</div>
+
+<div class="card">
+<p class="big">🔴 PROBLEMAS</p>
+<p>❌ No aceptar</p>
+<p>❌ Marginación</p>
+<p>❌ Racismo</p>
+<p>❌ Xenofobia</p>
+</div>
+
+<div class="card">
+<p class="big">🟢 OBJETIVO</p>
+<p>👉 Vivir juntos con respeto</p>
+</div>
+
+<div class="card">
+<h2>🎯 Ejemplos reales</h2>
+
+<p>👦 Alumno nuevo → nadie le habla ❌</p>
+<p>👧 Respetar su cultura → inclusión ✅</p>
+<p>⚽ No dejar jugar → discriminación ❌</p>
+<p>🤝 Ayudar → integración ✅</p>
+
+</div>
+
+<div class="card">
+<h2>🧠 ¿Correcto o incorrecto?</h2>
+
+<p>No dejar sentarse a alguien por ser extranjero</p>
+<button onclick="check('r1','bad')">Correcto</button>
+<button onclick="check('r1','ok')">Incorrecto</button>
+<p id="r1" class="result"></p>
+
+<p>Respetar la cultura de otra persona</p>
+<button onclick="check('r2','ok')">Correcto</button>
+<button onclick="check('r2','bad')">Incorrecto</button>
+<p id="r2" class="result"></p>
+
+</div>
+
+<div class="card">
+<h2>💭 Piensa</h2>
+
+<p>👉 ¿Cómo te sentirías si nadie te hablara?</p>
+<p>👉 ¿Qué harías para ayudar?</p>
+
+</div>
+
+<div class="card">
+<h2>🎭 Caso real</h2>
+
+<p>Un alumno llega nuevo y no entiende el idioma.</p>
+
+<p>¿Qué haces?</p>
+
+<p>❌ Ignorar</p>
+<p>❌ Reír</p>
+<p>✅ Ayudar</p>
+
+</div>
+
+</div>
+
+<script>
+function check(id,type){
+let el=document.getElementById(id);
+
+if(type=="ok"){
+el.innerHTML="✅ Bien";
+el.style.color="green";
+}else{
+el.innerHTML="❌ Mal";
+el.style.color="red";
+}
+}
+</script>
+
+</body>
+</html>
